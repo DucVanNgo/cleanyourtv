@@ -1,0 +1,6 @@
+{
+  "tv": "Philips 65OLED708 (Google TV TA1, PH1M_WW_9972, TPV)",
+  "os": "Google TV 14",
+  "brand": "Philips",
+  "notes": "Derived from the 55OLED708 list and checked against this TV's package list, not yet lived with: TP Vision DAC/GEL/FrameworkLogger telemetry, Samba TV ACR, feedback agent and first-setup leftovers off; Play-Fi, Control4, Matter, Alexa, Mimi, Chromecast/DIAL and the launcher path optional and off; AirPlay, Assistant, firmware updates, Ambilight, Live TV and HDMI inputs kept; stock launcher kept"
+}
